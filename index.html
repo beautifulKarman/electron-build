@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мій Electron Додаток</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>Вітаємо в Electron Додатку!</h1>
+            <p class="subtitle">Версія 2.0.0</p>
+        </header>
+        
+        <main class="main-content">
+            <section class="info-section">
+                <h2>Про цей додаток</h2>
+                <p>Це крос-платформний додаток, створений за допомогою Electron.</p>
+                <p>Він демонструє можливості створення десктопних додатків з використанням веб-технологій.</p>
+            </section>
+            
+            <section class="features-section">
+                <h3>Основні можливості:</h3>
+                <ul>
+                    <li>Створення нативних додатків</li>
+                    <li>Крос-платформність</li>
+                    <li>Використання HTML, CSS та JavaScript</li>
+                    <li>Доступ до системних API</li>
+                </ul>
+            </section>
+            
+            <div class="button-group">
+                <button id="actionBtn" class="btn btn-primary">Виконати дію</button>
+                <button id="infoBtn" class="btn btn-secondary">Показати інформацію</button>
+                <button id="themeBtn" class="btn btn-tertiary">Змінити тему</button>
+            </div>
+            
+            <div id="output" class="output-area"></div>
+        </main>
+        
+        <footer class="footer">
+            <p>© 2026  Мій Electron Додаток. Всі права захищені.</p>
+            <p id="appInfo" class="app-info"></p>
+        </footer>
+    </div>
+    
+    <script src="renderer.js"></script>
+</body>
+</html>
